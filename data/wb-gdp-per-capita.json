@@ -1,0 +1,1454 @@
+[
+  {
+    "code": "AFE",
+    "name": "Africa Eastern and Southern",
+    "value": 4635.1250488764,
+    "date": "2024"
+  },
+  {
+    "code": "AFW",
+    "name": "Africa Western and Central",
+    "value": 6840.33388231922,
+    "date": "2024"
+  },
+  {
+    "code": "ARB",
+    "name": "Arab World",
+    "value": 18963.7188719868,
+    "date": "2024"
+  },
+  {
+    "code": "CSS",
+    "name": "Caribbean small states",
+    "value": 38670.9082440011,
+    "date": "2024"
+  },
+  {
+    "code": "CEB",
+    "name": "Central Europe and the Baltics",
+    "value": 50542.6280755689,
+    "date": "2024"
+  },
+  {
+    "code": "EAR",
+    "name": "Early-demographic dividend",
+    "value": 13811.1555049488,
+    "date": "2024"
+  },
+  {
+    "code": "EAS",
+    "name": "East Asia & Pacific",
+    "value": 27438.5129211192,
+    "date": "2024"
+  },
+  {
+    "code": "EAP",
+    "name": "East Asia & Pacific (excluding high income)",
+    "value": 23283.4130214757,
+    "date": "2024"
+  },
+  {
+    "code": "TEA",
+    "name": "East Asia & Pacific (IDA & IBRD countries)",
+    "value": 23545.5187860765,
+    "date": "2024"
+  },
+  {
+    "code": "EMU",
+    "name": "Euro area",
+    "value": 65966.8442234144,
+    "date": "2024"
+  },
+  {
+    "code": "ECS",
+    "name": "Europe & Central Asia",
+    "value": 52686.8964371402,
+    "date": "2024"
+  },
+  {
+    "code": "ECA",
+    "name": "Europe & Central Asia (excluding high income)",
+    "value": 29265.2526450133,
+    "date": "2024"
+  },
+  {
+    "code": "TEC",
+    "name": "Europe & Central Asia (IDA & IBRD countries)",
+    "value": 38191.6752565419,
+    "date": "2024"
+  },
+  {
+    "code": "EUU",
+    "name": "European Union",
+    "value": 63808.066483507,
+    "date": "2024"
+  },
+  {
+    "code": "HPC",
+    "name": "Heavily indebted poor countries (HIPC)",
+    "value": 3620.11674779792,
+    "date": "2024"
+  },
+  {
+    "code": "XD",
+    "name": "High income",
+    "value": 67537.3747554791,
+    "date": "2024"
+  },
+  {
+    "code": "IBD",
+    "name": "IBRD only",
+    "value": 21007.2920507601,
+    "date": "2024"
+  },
+  {
+    "code": "IBT",
+    "name": "IDA & IBRD total",
+    "value": 16713.4152377213,
+    "date": "2024"
+  },
+  {
+    "code": "IDB",
+    "name": "IDA blend",
+    "value": 7676.22430731754,
+    "date": "2024"
+  },
+  {
+    "code": "IDX",
+    "name": "IDA only",
+    "value": 4713.40465729198,
+    "date": "2024"
+  },
+  {
+    "code": "IDA",
+    "name": "IDA total",
+    "value": 5736.82650018978,
+    "date": "2024"
+  },
+  {
+    "code": "LTE",
+    "name": "Late-demographic dividend",
+    "value": 28387.5107480613,
+    "date": "2024"
+  },
+  {
+    "code": "LCN",
+    "name": "Latin America & Caribbean",
+    "value": 23059.8669505445,
+    "date": "2024"
+  },
+  {
+    "code": "LAC",
+    "name": "Latin America & Caribbean (excluding high income)",
+    "value": 22069.8710887458,
+    "date": "2024"
+  },
+  {
+    "code": "TLA",
+    "name": "Latin America & the Caribbean (IDA & IBRD countries)",
+    "value": 22938.8544443974,
+    "date": "2024"
+  },
+  {
+    "code": "LDC",
+    "name": "Least developed countries: UN classification",
+    "value": 4468.51455719252,
+    "date": "2024"
+  },
+  {
+    "code": "LMY",
+    "name": "Low & middle income",
+    "value": 15561.275392703,
+    "date": "2024"
+  },
+  {
+    "code": "XM",
+    "name": "Low income",
+    "value": 2547.25470760241,
+    "date": "2024"
+  },
+  {
+    "code": "XN",
+    "name": "Lower middle income",
+    "value": 10166.1166022825,
+    "date": "2024"
+  },
+  {
+    "code": "MEA",
+    "name": "Middle East, North Africa, Afghanistan & Pakistan",
+    "value": 16325.7848019477,
+    "date": "2024"
+  },
+  {
+    "code": "MNA",
+    "name": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",
+    "value": 11251.4824664853,
+    "date": "2024"
+  },
+  {
+    "code": "TMN",
+    "name": "Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",
+    "value": 11299.4554855773,
+    "date": "2024"
+  },
+  {
+    "code": "MIC",
+    "name": "Middle income",
+    "value": 17196.0137583471,
+    "date": "2024"
+  },
+  {
+    "code": "NAC",
+    "name": "North America",
+    "value": 83936.752895039,
+    "date": "2024"
+  },
+  {
+    "code": "OED",
+    "name": "OECD members",
+    "value": 62344.5282358954,
+    "date": "2024"
+  },
+  {
+    "code": "OSS",
+    "name": "Other small states",
+    "value": 29435.9436697315,
+    "date": "2024"
+  },
+  {
+    "code": "PSS",
+    "name": "Pacific island small states",
+    "value": 8326.23496459608,
+    "date": "2024"
+  },
+  {
+    "code": "PST",
+    "name": "Post-demographic dividend",
+    "value": 68602.7221788617,
+    "date": "2024"
+  },
+  {
+    "code": "PRE",
+    "name": "Pre-demographic dividend",
+    "value": 5273.74958372838,
+    "date": "2024"
+  },
+  {
+    "code": "SST",
+    "name": "Small states",
+    "value": 28670.4071711442,
+    "date": "2024"
+  },
+  {
+    "code": "SAS",
+    "name": "South Asia",
+    "value": 10594.5335959681,
+    "date": "2024"
+  },
+  {
+    "code": "TSA",
+    "name": "South Asia (IDA & IBRD)",
+    "value": 10594.5335959681,
+    "date": "2024"
+  },
+  {
+    "code": "SSF",
+    "name": "Sub-Saharan Africa",
+    "value": 5525.75233957231,
+    "date": "2024"
+  },
+  {
+    "code": "SSA",
+    "name": "Sub-Saharan Africa (excluding high income)",
+    "value": 5523.13654766133,
+    "date": "2024"
+  },
+  {
+    "code": "TSS",
+    "name": "Sub-Saharan Africa (IDA & IBRD countries)",
+    "value": 5525.75233957231,
+    "date": "2024"
+  },
+  {
+    "code": "XT",
+    "name": "Upper middle income",
+    "value": 24046.0225883619,
+    "date": "2024"
+  },
+  {
+    "code": "WLD",
+    "name": "World",
+    "value": 24544.4750035019,
+    "date": "2024"
+  },
+  {
+    "code": "AFG",
+    "name": "Afghanistan",
+    "value": 2236.19907311431,
+    "date": "2024"
+  },
+  {
+    "code": "ALB",
+    "name": "Albania",
+    "value": 26701.7649330157,
+    "date": "2024"
+  },
+  {
+    "code": "DZA",
+    "name": "Algeria",
+    "value": 17646.332598878,
+    "date": "2024"
+  },
+  {
+    "code": "AND",
+    "name": "Andorra",
+    "value": 75394.8581564469,
+    "date": "2024"
+  },
+  {
+    "code": "AGO",
+    "name": "Angola",
+    "value": 9963.59020874287,
+    "date": "2024"
+  },
+  {
+    "code": "ATG",
+    "name": "Antigua and Barbuda",
+    "value": 33351.5904481886,
+    "date": "2024"
+  },
+  {
+    "code": "ARG",
+    "name": "Argentina",
+    "value": 30475.3876517556,
+    "date": "2024"
+  },
+  {
+    "code": "ARM",
+    "name": "Armenia",
+    "value": 22856.32510991,
+    "date": "2024"
+  },
+  {
+    "code": "ABW",
+    "name": "Aruba",
+    "value": 51712.1531358934,
+    "date": "2024"
+  },
+  {
+    "code": "AUS",
+    "name": "Australia",
+    "value": 72117.8826659555,
+    "date": "2024"
+  },
+  {
+    "code": "AUT",
+    "name": "Austria",
+    "value": 75774.4136543206,
+    "date": "2024"
+  },
+  {
+    "code": "AZE",
+    "name": "Azerbaijan",
+    "value": 25146.3588844273,
+    "date": "2024"
+  },
+  {
+    "code": "BHS",
+    "name": "Bahamas, The",
+    "value": 41257.7650774105,
+    "date": "2024"
+  },
+  {
+    "code": "BHR",
+    "name": "Bahrain",
+    "value": 67230.1000247874,
+    "date": "2024"
+  },
+  {
+    "code": "BGD",
+    "name": "Bangladesh",
+    "value": 9660.77962818873,
+    "date": "2024"
+  },
+  {
+    "code": "BRB",
+    "name": "Barbados",
+    "value": 24539.6254147583,
+    "date": "2024"
+  },
+  {
+    "code": "BLR",
+    "name": "Belarus",
+    "value": 33166.3827902975,
+    "date": "2024"
+  },
+  {
+    "code": "BEL",
+    "name": "Belgium",
+    "value": 74224.5510568017,
+    "date": "2024"
+  },
+  {
+    "code": "BLZ",
+    "name": "Belize",
+    "value": 14367.3539278152,
+    "date": "2024"
+  },
+  {
+    "code": "BEN",
+    "name": "Benin",
+    "value": 4441.00443511982,
+    "date": "2024"
+  },
+  {
+    "code": "BMU",
+    "name": "Bermuda",
+    "value": 118727.973294368,
+    "date": "2024"
+  },
+  {
+    "code": "BTN",
+    "name": "Bhutan",
+    "value": 17762.4053956096,
+    "date": "2024"
+  },
+  {
+    "code": "BOL",
+    "name": "Bolivia",
+    "value": 12896.3370149215,
+    "date": "2024"
+  },
+  {
+    "code": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "value": 25148.0128390147,
+    "date": "2024"
+  },
+  {
+    "code": "BWA",
+    "name": "Botswana",
+    "value": 20612.4785435561,
+    "date": "2024"
+  },
+  {
+    "code": "BRA",
+    "name": "Brazil",
+    "value": 22370.9182253225,
+    "date": "2024"
+  },
+  {
+    "code": "BRN",
+    "name": "Brunei Darussalam",
+    "value": 90009.8912498003,
+    "date": "2024"
+  },
+  {
+    "code": "BGR",
+    "name": "Bulgaria",
+    "value": 41969.595471884,
+    "date": "2024"
+  },
+  {
+    "code": "BFA",
+    "name": "Burkina Faso",
+    "value": 2901.04214238045,
+    "date": "2024"
+  },
+  {
+    "code": "BDI",
+    "name": "Burundi",
+    "value": 1193.03528498996,
+    "date": "2024"
+  },
+  {
+    "code": "CPV",
+    "name": "Cabo Verde",
+    "value": 11184.7207350908,
+    "date": "2024"
+  },
+  {
+    "code": "KHM",
+    "name": "Cambodia",
+    "value": 7981.50816402382,
+    "date": "2024"
+  },
+  {
+    "code": "CMR",
+    "name": "Cameroon",
+    "value": 5597.10321648993,
+    "date": "2024"
+  },
+  {
+    "code": "CAN",
+    "name": "Canada",
+    "value": 65482.9454728344,
+    "date": "2024"
+  },
+  {
+    "code": "CYM",
+    "name": "Cayman Islands",
+    "value": 92201.086358256,
+    "date": "2024"
+  },
+  {
+    "code": "CAF",
+    "name": "Central African Republic",
+    "value": 1264.93671692975,
+    "date": "2024"
+  },
+  {
+    "code": "TCD",
+    "name": "Chad",
+    "value": 2766.98134913811,
+    "date": "2024"
+  },
+  {
+    "code": "CHL",
+    "name": "Chile",
+    "value": 36070.892945837,
+    "date": "2024"
+  },
+  {
+    "code": "CHN",
+    "name": "China",
+    "value": 27139.5181633767,
+    "date": "2024"
+  },
+  {
+    "code": "COL",
+    "name": "Colombia",
+    "value": 22439.4001359818,
+    "date": "2024"
+  },
+  {
+    "code": "COM",
+    "name": "Comoros",
+    "value": 4047.95264193561,
+    "date": "2024"
+  },
+  {
+    "code": "COD",
+    "name": "Congo, Dem. Rep.",
+    "value": 1823.27705135453,
+    "date": "2024"
+  },
+  {
+    "code": "COG",
+    "name": "Congo, Rep.",
+    "value": 7003.66225819816,
+    "date": "2024"
+  },
+  {
+    "code": "CRI",
+    "name": "Costa Rica",
+    "value": 31552.1489834288,
+    "date": "2024"
+  },
+  {
+    "code": "CIV",
+    "name": "Cote d'Ivoire",
+    "value": 7680.36980823038,
+    "date": "2024"
+  },
+  {
+    "code": "HRV",
+    "name": "Croatia",
+    "value": 49550.8073348367,
+    "date": "2024"
+  },
+  {
+    "code": "CUW",
+    "name": "Curacao",
+    "value": 32740.7736763943,
+    "date": "2024"
+  },
+  {
+    "code": "CYP",
+    "name": "Cyprus",
+    "value": 63006.765625,
+    "date": "2024"
+  },
+  {
+    "code": "CZE",
+    "name": "Czechia",
+    "value": 57625.0961715706,
+    "date": "2024"
+  },
+  {
+    "code": "DNK",
+    "name": "Denmark",
+    "value": 80937.8001363997,
+    "date": "2024"
+  },
+  {
+    "code": "DJI",
+    "name": "Djibouti",
+    "value": 7821.62138070711,
+    "date": "2024"
+  },
+  {
+    "code": "DMA",
+    "name": "Dominica",
+    "value": 21331.6193698018,
+    "date": "2024"
+  },
+  {
+    "code": "DOM",
+    "name": "Dominican Republic",
+    "value": 27581.6606581871,
+    "date": "2024"
+  },
+  {
+    "code": "ECU",
+    "name": "Ecuador",
+    "value": 15848.3400023446,
+    "date": "2024"
+  },
+  {
+    "code": "EGY",
+    "name": "Egypt, Arab Rep.",
+    "value": 19121.874936645,
+    "date": "2024"
+  },
+  {
+    "code": "SLV",
+    "name": "El Salvador",
+    "value": 13258.1805042704,
+    "date": "2024"
+  },
+  {
+    "code": "GNQ",
+    "name": "Equatorial Guinea",
+    "value": 17072.4273818835,
+    "date": "2024"
+  },
+  {
+    "code": "EST",
+    "name": "Estonia",
+    "value": 50395.7686402966,
+    "date": "2024"
+  },
+  {
+    "code": "SWZ",
+    "name": "Eswatini",
+    "value": 11822.961305357,
+    "date": "2024"
+  },
+  {
+    "code": "ETH",
+    "name": "Ethiopia",
+    "value": 3292.3093336937,
+    "date": "2024"
+  },
+  {
+    "code": "FRO",
+    "name": "Faroe Islands",
+    "value": 82089.2832575392,
+    "date": "2024"
+  },
+  {
+    "code": "FJI",
+    "name": "Fiji",
+    "value": 15472.737444718,
+    "date": "2024"
+  },
+  {
+    "code": "FIN",
+    "name": "Finland",
+    "value": 65137.1816928289,
+    "date": "2024"
+  },
+  {
+    "code": "FRA",
+    "name": "France",
+    "value": 62524.5434134804,
+    "date": "2024"
+  },
+  {
+    "code": "GAB",
+    "name": "Gabon",
+    "value": 21541.4112646776,
+    "date": "2024"
+  },
+  {
+    "code": "GMB",
+    "name": "Gambia, The",
+    "value": 3480.66001035486,
+    "date": "2024"
+  },
+  {
+    "code": "GEO",
+    "name": "Georgia",
+    "value": 27486.8762116648,
+    "date": "2024"
+  },
+  {
+    "code": "DEU",
+    "name": "Germany",
+    "value": 73957.0012170966,
+    "date": "2024"
+  },
+  {
+    "code": "GHA",
+    "name": "Ghana",
+    "value": 8051.19381149848,
+    "date": "2024"
+  },
+  {
+    "code": "GRC",
+    "name": "Greece",
+    "value": 44170.9556658376,
+    "date": "2024"
+  },
+  {
+    "code": "GRD",
+    "name": "Grenada",
+    "value": 19903.184889337,
+    "date": "2024"
+  },
+  {
+    "code": "GTM",
+    "name": "Guatemala",
+    "value": 14393.0528302577,
+    "date": "2024"
+  },
+  {
+    "code": "GIN",
+    "name": "Guinea",
+    "value": 4571.93087130821,
+    "date": "2024"
+  },
+  {
+    "code": "GNB",
+    "name": "Guinea-Bissau",
+    "value": 3093.46533465682,
+    "date": "2024"
+  },
+  {
+    "code": "GUY",
+    "name": "Guyana",
+    "value": 80271.4254322872,
+    "date": "2024"
+  },
+  {
+    "code": "HTI",
+    "name": "Haiti",
+    "value": 3168.87908307377,
+    "date": "2024"
+  },
+  {
+    "code": "HND",
+    "name": "Honduras",
+    "value": 7502.56902428309,
+    "date": "2024"
+  },
+  {
+    "code": "HKG",
+    "name": "Hong Kong SAR, China",
+    "value": 75341.6985534061,
+    "date": "2024"
+  },
+  {
+    "code": "HUN",
+    "name": "Hungary",
+    "value": 48540.1614792293,
+    "date": "2024"
+  },
+  {
+    "code": "ISL",
+    "name": "Iceland",
+    "value": 83561.4294628375,
+    "date": "2024"
+  },
+  {
+    "code": "IND",
+    "name": "India",
+    "value": 10718.5934040662,
+    "date": "2024"
+  },
+  {
+    "code": "IDN",
+    "name": "Indonesia",
+    "value": 16472.4825935409,
+    "date": "2024"
+  },
+  {
+    "code": "IRN",
+    "name": "Iran, Islamic Rep.",
+    "value": 19902.7484779621,
+    "date": "2024"
+  },
+  {
+    "code": "IRQ",
+    "name": "Iraq",
+    "value": 14485.3248937523,
+    "date": "2024"
+  },
+  {
+    "code": "IRL",
+    "name": "Ireland",
+    "value": 140779.203379453,
+    "date": "2024"
+  },
+  {
+    "code": "ISR",
+    "name": "Israel",
+    "value": 57277.8631217651,
+    "date": "2024"
+  },
+  {
+    "code": "ITA",
+    "name": "Italy",
+    "value": 62292.9012423008,
+    "date": "2024"
+  },
+  {
+    "code": "JAM",
+    "name": "Jamaica",
+    "value": 12908.9862451809,
+    "date": "2024"
+  },
+  {
+    "code": "JPN",
+    "name": "Japan",
+    "value": 54156.2687689605,
+    "date": "2024"
+  },
+  {
+    "code": "JOR",
+    "name": "Jordan",
+    "value": 11916.3623210714,
+    "date": "2024"
+  },
+  {
+    "code": "KAZ",
+    "name": "Kazakhstan",
+    "value": 40950.3167392792,
+    "date": "2024"
+  },
+  {
+    "code": "KEN",
+    "name": "Kenya",
+    "value": 6649.67919174449,
+    "date": "2024"
+  },
+  {
+    "code": "KIR",
+    "name": "Kiribati",
+    "value": 3728.03970809328,
+    "date": "2024"
+  },
+  {
+    "code": "KOR",
+    "name": "Korea, Rep.",
+    "value": 61051.3492502498,
+    "date": "2024"
+  },
+  {
+    "code": "XKX",
+    "name": "Kosovo",
+    "value": 17890.3600994298,
+    "date": "2024"
+  },
+  {
+    "code": "KWT",
+    "name": "Kuwait",
+    "value": 53119.3783662664,
+    "date": "2024"
+  },
+  {
+    "code": "KGZ",
+    "name": "Kyrgyz Republic",
+    "value": 8208.03081858011,
+    "date": "2024"
+  },
+  {
+    "code": "LAO",
+    "name": "Lao PDR",
+    "value": 9790.02538664409,
+    "date": "2024"
+  },
+  {
+    "code": "LVA",
+    "name": "Latvia",
+    "value": 43873.3777849582,
+    "date": "2024"
+  },
+  {
+    "code": "LBN",
+    "name": "Lebanon",
+    "value": 11917.4502960889,
+    "date": "2024"
+  },
+  {
+    "code": "LSO",
+    "name": "Lesotho",
+    "value": 3070.79580931865,
+    "date": "2024"
+  },
+  {
+    "code": "LBR",
+    "name": "Liberia",
+    "value": 1873.76133636244,
+    "date": "2024"
+  },
+  {
+    "code": "LBY",
+    "name": "Libya",
+    "value": 14324.5818697336,
+    "date": "2024"
+  },
+  {
+    "code": "LTU",
+    "name": "Lithuania",
+    "value": 55699.3734421294,
+    "date": "2024"
+  },
+  {
+    "code": "LUX",
+    "name": "Luxembourg",
+    "value": 156079.3685607,
+    "date": "2024"
+  },
+  {
+    "code": "MAC",
+    "name": "Macao SAR, China",
+    "value": 127144.298137913,
+    "date": "2024"
+  },
+  {
+    "code": "MDG",
+    "name": "Madagascar",
+    "value": 1888.66403175151,
+    "date": "2024"
+  },
+  {
+    "code": "MWI",
+    "name": "Malawi",
+    "value": 1860.31534523381,
+    "date": "2024"
+  },
+  {
+    "code": "MYS",
+    "name": "Malaysia",
+    "value": 38835.6013146653,
+    "date": "2024"
+  },
+  {
+    "code": "MDV",
+    "name": "Maldives",
+    "value": 26220.8078173473,
+    "date": "2024"
+  },
+  {
+    "code": "MLI",
+    "name": "Mali",
+    "value": 3321.57614442921,
+    "date": "2024"
+  },
+  {
+    "code": "MLT",
+    "name": "Malta",
+    "value": 70062.9017440762,
+    "date": "2024"
+  },
+  {
+    "code": "MHL",
+    "name": "Marshall Islands",
+    "value": 8237.95897993999,
+    "date": "2024"
+  },
+  {
+    "code": "MRT",
+    "name": "Mauritania",
+    "value": 7379.45422386145,
+    "date": "2024"
+  },
+  {
+    "code": "MUS",
+    "name": "Mauritius",
+    "value": 31696.7381226145,
+    "date": "2024"
+  },
+  {
+    "code": "MEX",
+    "name": "Mexico",
+    "value": 25820.3527960242,
+    "date": "2024"
+  },
+  {
+    "code": "FSM",
+    "name": "Micronesia, Fed. Sts.",
+    "value": 4452.31995062055,
+    "date": "2024"
+  },
+  {
+    "code": "MDA",
+    "name": "Moldova",
+    "value": 18661.6606470212,
+    "date": "2024"
+  },
+  {
+    "code": "MNG",
+    "name": "Mongolia",
+    "value": 19172.5295870282,
+    "date": "2024"
+  },
+  {
+    "code": "MNE",
+    "name": "Montenegro",
+    "value": 34062.8241865953,
+    "date": "2024"
+  },
+  {
+    "code": "MAR",
+    "name": "Morocco",
+    "value": 10430.2490234375,
+    "date": "2024"
+  },
+  {
+    "code": "MOZ",
+    "name": "Mozambique",
+    "value": 1708.3035966667,
+    "date": "2024"
+  },
+  {
+    "code": "MMR",
+    "name": "Myanmar",
+    "value": 6006.17514543646,
+    "date": "2024"
+  },
+  {
+    "code": "NAM",
+    "name": "Namibia",
+    "value": 11697.9201596588,
+    "date": "2024"
+  },
+  {
+    "code": "NRU",
+    "name": "Naoero",
+    "value": 13612.0368416276,
+    "date": "2024"
+  },
+  {
+    "code": "NPL",
+    "name": "Nepal",
+    "value": 5745.64525192255,
+    "date": "2024"
+  },
+  {
+    "code": "NLD",
+    "name": "Netherlands",
+    "value": 85218.3689343246,
+    "date": "2024"
+  },
+  {
+    "code": "NZL",
+    "name": "New Zealand",
+    "value": 55793.9990422226,
+    "date": "2024"
+  },
+  {
+    "code": "NIC",
+    "name": "Nicaragua",
+    "value": 8720.86923379042,
+    "date": "2024"
+  },
+  {
+    "code": "NER",
+    "name": "Niger",
+    "value": 2044.04904937758,
+    "date": "2024"
+  },
+  {
+    "code": "NGA",
+    "name": "Nigeria",
+    "value": 9099.86943863676,
+    "date": "2024"
+  },
+  {
+    "code": "MKD",
+    "name": "North Macedonia",
+    "value": 26995.5213483235,
+    "date": "2024"
+  },
+  {
+    "code": "NOR",
+    "name": "Norway",
+    "value": 105657.0339185,
+    "date": "2024"
+  },
+  {
+    "code": "OMN",
+    "name": "Oman",
+    "value": 41800.7841364086,
+    "date": "2024"
+  },
+  {
+    "code": "PAK",
+    "name": "Pakistan",
+    "value": 6263.186935403,
+    "date": "2024"
+  },
+  {
+    "code": "PLW",
+    "name": "Palau",
+    "value": 21059.1347141726,
+    "date": "2024"
+  },
+  {
+    "code": "PAN",
+    "name": "Panama",
+    "value": 41429.5092511481,
+    "date": "2024"
+  },
+  {
+    "code": "PNG",
+    "name": "Papua New Guinea",
+    "value": 4886.53186994995,
+    "date": "2024"
+  },
+  {
+    "code": "PRY",
+    "name": "Paraguay",
+    "value": 18631.6436164051,
+    "date": "2024"
+  },
+  {
+    "code": "PER",
+    "name": "Peru",
+    "value": 17881.8685833242,
+    "date": "2024"
+  },
+  {
+    "code": "PHL",
+    "name": "Philippines",
+    "value": 11813.805926453,
+    "date": "2024"
+  },
+  {
+    "code": "POL",
+    "name": "Poland",
+    "value": 51262.5105756884,
+    "date": "2024"
+  },
+  {
+    "code": "PRT",
+    "name": "Portugal",
+    "value": 52512.5651003677,
+    "date": "2024"
+  },
+  {
+    "code": "PRI",
+    "name": "Puerto Rico (US)",
+    "value": 50332.9848222477,
+    "date": "2024"
+  },
+  {
+    "code": "QAT",
+    "name": "Qatar",
+    "value": 126712.582876079,
+    "date": "2024"
+  },
+  {
+    "code": "ROU",
+    "name": "Romania",
+    "value": 49076.7137157187,
+    "date": "2024"
+  },
+  {
+    "code": "RUS",
+    "name": "Russian Federation",
+    "value": 47686.06640625,
+    "date": "2024"
+  },
+  {
+    "code": "RWA",
+    "name": "Rwanda",
+    "value": 3784.9629495071,
+    "date": "2024"
+  },
+  {
+    "code": "WSM",
+    "name": "Samoa",
+    "value": 8750.62541028446,
+    "date": "2024"
+  },
+  {
+    "code": "STP",
+    "name": "Sao Tome and Principe",
+    "value": 6274.34741942922,
+    "date": "2024"
+  },
+  {
+    "code": "SAU",
+    "name": "Saudi Arabia",
+    "value": 71936.2510663399,
+    "date": "2024"
+  },
+  {
+    "code": "SEN",
+    "name": "Senegal",
+    "value": 5097.24318834766,
+    "date": "2024"
+  },
+  {
+    "code": "SRB",
+    "name": "Serbia",
+    "value": 32832.274492238,
+    "date": "2024"
+  },
+  {
+    "code": "SYC",
+    "name": "Seychelles",
+    "value": 33339.491987317,
+    "date": "2024"
+  },
+  {
+    "code": "SLE",
+    "name": "Sierra Leone",
+    "value": 3527.42124292431,
+    "date": "2024"
+  },
+  {
+    "code": "SGP",
+    "name": "Singapore",
+    "value": 153161.175431382,
+    "date": "2024"
+  },
+  {
+    "code": "SXM",
+    "name": "Sint Maarten (Dutch part)",
+    "value": 53846.7442635227,
+    "date": "2024"
+  },
+  {
+    "code": "SVK",
+    "name": "Slovak Republic",
+    "value": 47846.6169154961,
+    "date": "2024"
+  },
+  {
+    "code": "SVN",
+    "name": "Slovenia",
+    "value": 57570.5904042272,
+    "date": "2024"
+  },
+  {
+    "code": "SLB",
+    "name": "Solomon Islands",
+    "value": 2679.1210283533,
+    "date": "2024"
+  },
+  {
+    "code": "SOM",
+    "name": "Somalia, Fed. Rep.",
+    "value": 1604.29116285918,
+    "date": "2024"
+  },
+  {
+    "code": "ZAF",
+    "name": "South Africa",
+    "value": 15478.6456794969,
+    "date": "2024"
+  },
+  {
+    "code": "ESP",
+    "name": "Spain",
+    "value": 58063.7350840487,
+    "date": "2024"
+  },
+  {
+    "code": "LKA",
+    "name": "Sri Lanka",
+    "value": 15701.0907191253,
+    "date": "2024"
+  },
+  {
+    "code": "KNA",
+    "name": "St. Kitts and Nevis",
+    "value": 34897.2104637487,
+    "date": "2024"
+  },
+  {
+    "code": "LCA",
+    "name": "St. Lucia",
+    "value": 28116.7677870924,
+    "date": "2024"
+  },
+  {
+    "code": "VCT",
+    "name": "St. Vincent and the Grenadines",
+    "value": 21302.9730252553,
+    "date": "2024"
+  },
+  {
+    "code": "SDN",
+    "name": "Sudan",
+    "value": 2118.88891601563,
+    "date": "2024"
+  },
+  {
+    "code": "SUR",
+    "name": "Suriname",
+    "value": 21832.187015648,
+    "date": "2024"
+  },
+  {
+    "code": "SWE",
+    "name": "Sweden",
+    "value": 71221.9379308266,
+    "date": "2024"
+  },
+  {
+    "code": "CHE",
+    "name": "Switzerland",
+    "value": 97467.7447151829,
+    "date": "2024"
+  },
+  {
+    "code": "TJK",
+    "name": "Tajikistan",
+    "value": 5413.83109811464,
+    "date": "2024"
+  },
+  {
+    "code": "TZA",
+    "name": "Tanzania",
+    "value": 4226.92626953125,
+    "date": "2024"
+  },
+  {
+    "code": "THA",
+    "name": "Thailand",
+    "value": 24909.2266037939,
+    "date": "2024"
+  },
+  {
+    "code": "TLS",
+    "name": "Timor-Leste",
+    "value": 4429.20182282365,
+    "date": "2024"
+  },
+  {
+    "code": "TGO",
+    "name": "Togo",
+    "value": 3814.83532681353,
+    "date": "2024"
+  },
+  {
+    "code": "TON",
+    "name": "Tonga",
+    "value": 8174.34840883872,
+    "date": "2024"
+  },
+  {
+    "code": "TTO",
+    "name": "Trinidad and Tobago",
+    "value": 36381.2720794439,
+    "date": "2024"
+  },
+  {
+    "code": "TUN",
+    "name": "Tunisia",
+    "value": 14542.0966234293,
+    "date": "2024"
+  },
+  {
+    "code": "TUR",
+    "name": "Turkiye",
+    "value": 45122.9317187258,
+    "date": "2024"
+  },
+  {
+    "code": "TKM",
+    "name": "Turkmenistan",
+    "value": 21025.8403822415,
+    "date": "2024"
+  },
+  {
+    "code": "TCA",
+    "name": "Turks and Caicos Islands",
+    "value": 38009.5079479808,
+    "date": "2024"
+  },
+  {
+    "code": "TUV",
+    "name": "Tuvalu",
+    "value": 6365.76616505123,
+    "date": "2024"
+  },
+  {
+    "code": "UGA",
+    "name": "Uganda",
+    "value": 3278.02086557843,
+    "date": "2024"
+  },
+  {
+    "code": "UKR",
+    "name": "Ukraine",
+    "value": 18636.13671875,
+    "date": "2024"
+  },
+  {
+    "code": "ARE",
+    "name": "United Arab Emirates",
+    "value": 79343.7793099888,
+    "date": "2024"
+  },
+  {
+    "code": "GBR",
+    "name": "United Kingdom",
+    "value": 62839.4679324927,
+    "date": "2024"
+  },
+  {
+    "code": "USA",
+    "name": "United States",
+    "value": 86169.6641581914,
+    "date": "2024"
+  },
+  {
+    "code": "URY",
+    "name": "Uruguay",
+    "value": 36596.7847357669,
+    "date": "2024"
+  },
+  {
+    "code": "UZB",
+    "name": "Uzbekistan",
+    "value": 12518.4323028403,
+    "date": "2024"
+  },
+  {
+    "code": "VUT",
+    "name": "Vanuatu",
+    "value": 4367.82503750089,
+    "date": "2024"
+  },
+  {
+    "code": "VNM",
+    "name": "Viet Nam",
+    "value": 16387.9087954113,
+    "date": "2024"
+  },
+  {
+    "code": "PSE",
+    "name": "West Bank and Gaza",
+    "value": 4770.6463157404,
+    "date": "2024"
+  },
+  {
+    "code": "ZMB",
+    "name": "Zambia",
+    "value": 4221.01397093025,
+    "date": "2024"
+  },
+  {
+    "code": "ZWE",
+    "name": "Zimbabwe",
+    "value": 5932.87021993648,
+    "date": "2024"
+  }
+]

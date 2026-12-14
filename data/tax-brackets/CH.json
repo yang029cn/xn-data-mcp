@@ -1,0 +1,23 @@
+{
+  "country": "Switzerland",
+  "country_code": "CH",
+  "currency": "CHF",
+  "currency_symbol": "CHF",
+  "filing_status": "single",
+  "tax_year": 2025,
+  "source": "https://taxsummaries.pwc.com/switzerland/individual/taxes-on-personal-income",
+  "notes": "Federal direct tax only (max 11.5%). Cantonal and municipal taxes (8-34%) apply in addition and vary significantly by location. Total effective rate depends heavily on canton of residence.",
+  "brackets": [
+    { "min": 0, "max": 17800, "rate": 0.0 },
+    { "min": 17800, "max": 31600, "rate": 0.0077 },
+    { "min": 31600, "max": 41400, "rate": 0.0088 },
+    { "min": 41400, "max": 55200, "rate": 0.026 },
+    { "min": 55200, "max": 72600, "rate": 0.0295 },
+    { "min": 72600, "max": 78100, "rate": 0.0505 },
+    { "min": 78100, "max": 103600, "rate": 0.06 },
+    { "min": 103600, "max": 134600, "rate": 0.065 },
+    { "min": 134600, "max": 176000, "rate": 0.07 },
+    { "min": 176000, "max": 755200, "rate": 0.0775 },
+    { "min": 755200, "max": null, "rate": 0.115 }
+  ]
+}

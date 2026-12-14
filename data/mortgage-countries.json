@@ -1,0 +1,840 @@
+[
+  {
+    "code": "US",
+    "name": "United States",
+    "nameZh": "美国",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "baseRate": 4.375,
+    "mortgageSpread": 2,
+    "firstTimeRate": 6.375,
+    "terms": [
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      100000,
+      5000000
+    ]
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "nameZh": "中国",
+    "currency": "CNY",
+    "currencySymbol": "¥",
+    "baseRate": 3.45,
+    "mortgageSpread": 0.8,
+    "firstTimeRate": 4.25,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      300000,
+      10000000
+    ]
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "nameZh": "日本",
+    "currency": "JPY",
+    "currencySymbol": "¥",
+    "baseRate": 1,
+    "mortgageSpread": 1.5,
+    "firstTimeRate": 2.5,
+    "terms": [
+      10,
+      20,
+      35
+    ],
+    "loanRange": [
+      10000000,
+      200000000
+    ]
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "nameZh": "英国",
+    "currency": "GBP",
+    "currencySymbol": "£",
+    "baseRate": 5.25,
+    "mortgageSpread": 1,
+    "firstTimeRate": 6.25,
+    "terms": [
+      15,
+      25,
+      35
+    ],
+    "loanRange": [
+      50000,
+      2000000
+    ]
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "nameZh": "德国",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 2,
+    "firstTimeRate": 4.25,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      100000,
+      3000000
+    ]
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "nameZh": "法国",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 1.8,
+    "firstTimeRate": 4.05,
+    "terms": [
+      15,
+      20,
+      25
+    ],
+    "loanRange": [
+      100000,
+      3000000
+    ]
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "nameZh": "加拿大",
+    "currency": "CAD",
+    "currencySymbol": "C$",
+    "baseRate": 2.25,
+    "mortgageSpread": 2.5,
+    "firstTimeRate": 4.75,
+    "terms": [
+      15,
+      25,
+      30
+    ],
+    "loanRange": [
+      100000,
+      3000000
+    ]
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "nameZh": "澳大利亚",
+    "currency": "AUD",
+    "currencySymbol": "A$",
+    "baseRate": 4.35,
+    "mortgageSpread": 2,
+    "firstTimeRate": 6.35,
+    "terms": [
+      15,
+      25,
+      30
+    ],
+    "loanRange": [
+      200000,
+      4000000
+    ]
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "nameZh": "韩国",
+    "currency": "KRW",
+    "currencySymbol": "₩",
+    "baseRate": 3.25,
+    "mortgageSpread": 1.5,
+    "firstTimeRate": 4.75,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      50000000,
+      5000000000
+    ]
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "nameZh": "印度",
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "baseRate": 6.5,
+    "mortgageSpread": 2.5,
+    "firstTimeRate": 9,
+    "terms": [
+      10,
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      500000,
+      500000000
+    ]
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "nameZh": "巴西",
+    "currency": "BRL",
+    "currencySymbol": "R$",
+    "baseRate": 14.25,
+    "mortgageSpread": 3,
+    "firstTimeRate": 17.25,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      50000,
+      5000000
+    ]
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "nameZh": "墨西哥",
+    "currency": "MXN",
+    "currencySymbol": "MX$",
+    "baseRate": 6.5,
+    "mortgageSpread": 3.5,
+    "firstTimeRate": 10,
+    "terms": [
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      300000,
+      15000000
+    ]
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "nameZh": "新加坡",
+    "currency": "SGD",
+    "currencySymbol": "S$",
+    "baseRate": 3,
+    "mortgageSpread": 1,
+    "firstTimeRate": 4,
+    "terms": [
+      15,
+      25,
+      30
+    ],
+    "loanRange": [
+      300000,
+      5000000
+    ]
+  },
+  {
+    "code": "HK",
+    "name": "Hong Kong",
+    "nameZh": "香港",
+    "currency": "HKD",
+    "currencySymbol": "HK$",
+    "baseRate": 4.5,
+    "mortgageSpread": 1,
+    "firstTimeRate": 5.5,
+    "terms": [
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      2000000,
+      50000000
+    ]
+  },
+  {
+    "code": "TW",
+    "name": "Taiwan",
+    "nameZh": "台湾",
+    "currency": "TWD",
+    "currencySymbol": "NT$",
+    "baseRate": 2,
+    "mortgageSpread": 1.2,
+    "firstTimeRate": 3.2,
+    "terms": [
+      20,
+      30
+    ],
+    "loanRange": [
+      2000000,
+      50000000
+    ]
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "nameZh": "瑞士",
+    "currency": "CHF",
+    "currencySymbol": "CHF",
+    "baseRate": 0.5,
+    "mortgageSpread": 2,
+    "firstTimeRate": 2.5,
+    "terms": [
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      200000,
+      5000000
+    ]
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "nameZh": "瑞典",
+    "currency": "SEK",
+    "currencySymbol": "kr",
+    "baseRate": 3.5,
+    "mortgageSpread": 1.5,
+    "firstTimeRate": 5,
+    "terms": [
+      15,
+      25,
+      30
+    ],
+    "loanRange": [
+      500000,
+      20000000
+    ]
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "nameZh": "挪威",
+    "currency": "NOK",
+    "currencySymbol": "kr",
+    "baseRate": 4.5,
+    "mortgageSpread": 1.5,
+    "firstTimeRate": 6,
+    "terms": [
+      15,
+      25,
+      30
+    ],
+    "loanRange": [
+      500000,
+      20000000
+    ]
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "nameZh": "丹麦",
+    "currency": "DKK",
+    "currencySymbol": "kr",
+    "baseRate": 3.25,
+    "mortgageSpread": 1,
+    "firstTimeRate": 4.25,
+    "terms": [
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      500000,
+      15000000
+    ]
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "nameZh": "荷兰",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 1.8,
+    "firstTimeRate": 4.05,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      100000,
+      3000000
+    ]
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "nameZh": "西班牙",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 2.2,
+    "firstTimeRate": 4.45,
+    "terms": [
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      80000,
+      2000000
+    ]
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "nameZh": "意大利",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 2.5,
+    "firstTimeRate": 4.75,
+    "terms": [
+      15,
+      20,
+      25
+    ],
+    "loanRange": [
+      80000,
+      2000000
+    ]
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "nameZh": "葡萄牙",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 2,
+    "firstTimeRate": 4.25,
+    "terms": [
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      50000,
+      1500000
+    ]
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "nameZh": "爱尔兰",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 2,
+    "firstTimeRate": 4.25,
+    "terms": [
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      100000,
+      2000000
+    ]
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "nameZh": "比利时",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 2,
+    "firstTimeRate": 4.25,
+    "terms": [
+      10,
+      20,
+      25
+    ],
+    "loanRange": [
+      100000,
+      2000000
+    ]
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "nameZh": "奥地利",
+    "currency": "EUR",
+    "currencySymbol": "€",
+    "baseRate": 2.25,
+    "mortgageSpread": 2,
+    "firstTimeRate": 4.25,
+    "terms": [
+      15,
+      20,
+      25
+    ],
+    "loanRange": [
+      100000,
+      3000000
+    ]
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "nameZh": "波兰",
+    "currency": "PLN",
+    "currencySymbol": "zł",
+    "baseRate": 3.75,
+    "mortgageSpread": 2.5,
+    "firstTimeRate": 6.25,
+    "terms": [
+      15,
+      25,
+      30
+    ],
+    "loanRange": [
+      100000,
+      3000000
+    ]
+  },
+  {
+    "code": "CZ",
+    "name": "Czech Republic",
+    "nameZh": "捷克",
+    "currency": "CZK",
+    "currencySymbol": "Kč",
+    "baseRate": 3.75,
+    "mortgageSpread": 2,
+    "firstTimeRate": 5.75,
+    "terms": [
+      15,
+      20,
+      30
+    ],
+    "loanRange": [
+      1000000,
+      30000000
+    ]
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "nameZh": "俄罗斯",
+    "currency": "RUB",
+    "currencySymbol": "₽",
+    "baseRate": 21,
+    "mortgageSpread": 3,
+    "firstTimeRate": 24,
+    "terms": [
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      1000000,
+      100000000
+    ]
+  },
+  {
+    "code": "TR",
+    "name": "Turkey",
+    "nameZh": "土耳其",
+    "currency": "TRY",
+    "currencySymbol": "₺",
+    "baseRate": 40,
+    "mortgageSpread": 5,
+    "firstTimeRate": 45,
+    "terms": [
+      5,
+      10,
+      15
+    ],
+    "loanRange": [
+      500000,
+      20000000
+    ]
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "nameZh": "南非",
+    "currency": "ZAR",
+    "currencySymbol": "R",
+    "baseRate": 8.25,
+    "mortgageSpread": 2,
+    "firstTimeRate": 10.25,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      300000,
+      15000000
+    ]
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "nameZh": "阿联酋",
+    "currency": "AED",
+    "currencySymbol": "د.إ",
+    "baseRate": 5,
+    "mortgageSpread": 2.5,
+    "firstTimeRate": 7.5,
+    "terms": [
+      10,
+      15,
+      25
+    ],
+    "loanRange": [
+      500000,
+      20000000
+    ]
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "nameZh": "沙特阿拉伯",
+    "currency": "SAR",
+    "currencySymbol": "﷼",
+    "baseRate": 5.25,
+    "mortgageSpread": 2,
+    "firstTimeRate": 7.25,
+    "terms": [
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      300000,
+      10000000
+    ]
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "nameZh": "马来西亚",
+    "currency": "MYR",
+    "currencySymbol": "RM",
+    "baseRate": 3,
+    "mortgageSpread": 1.5,
+    "firstTimeRate": 4.5,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      100000,
+      3000000
+    ]
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "nameZh": "泰国",
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "baseRate": 1,
+    "mortgageSpread": 3,
+    "firstTimeRate": 4,
+    "terms": [
+      10,
+      20,
+      30
+    ],
+    "loanRange": [
+      500000,
+      30000000
+    ]
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "nameZh": "菲律宾",
+    "currency": "PHP",
+    "currencySymbol": "₱",
+    "baseRate": 4.75,
+    "mortgageSpread": 3,
+    "firstTimeRate": 7.75,
+    "terms": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      500000,
+      50000000
+    ]
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "nameZh": "印度尼西亚",
+    "currency": "IDR",
+    "currencySymbol": "Rp",
+    "baseRate": 5.75,
+    "mortgageSpread": 3,
+    "firstTimeRate": 8.75,
+    "terms": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      200000000,
+      50000000000
+    ]
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "nameZh": "越南",
+    "currency": "VND",
+    "currencySymbol": "₫",
+    "baseRate": 4.5,
+    "mortgageSpread": 3.5,
+    "firstTimeRate": 8,
+    "terms": [
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      300000000,
+      50000000000
+    ]
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "nameZh": "新西兰",
+    "currency": "NZD",
+    "currencySymbol": "NZ$",
+    "baseRate": 2.5,
+    "mortgageSpread": 2.5,
+    "firstTimeRate": 5,
+    "terms": [
+      15,
+      25,
+      30
+    ],
+    "loanRange": [
+      200000,
+      4000000
+    ]
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "nameZh": "智利",
+    "currency": "CLP",
+    "currencySymbol": "CLP$",
+    "baseRate": 4.5,
+    "mortgageSpread": 3,
+    "firstTimeRate": 7.5,
+    "terms": [
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      30000000,
+      3000000000
+    ]
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "nameZh": "哥伦比亚",
+    "currency": "COP",
+    "currencySymbol": "COL$",
+    "baseRate": 12,
+    "mortgageSpread": 3,
+    "firstTimeRate": 15,
+    "terms": [
+      10,
+      15,
+      20
+    ],
+    "loanRange": [
+      50000000,
+      3000000000
+    ]
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "nameZh": "阿根廷",
+    "currency": "ARS",
+    "currencySymbol": "AR$",
+    "baseRate": 29,
+    "mortgageSpread": 5,
+    "firstTimeRate": 34,
+    "terms": [
+      5,
+      10,
+      15
+    ],
+    "loanRange": [
+      5000000,
+      300000000
+    ]
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "nameZh": "埃及",
+    "currency": "EGP",
+    "currencySymbol": "E£",
+    "baseRate": 18,
+    "mortgageSpread": 4,
+    "firstTimeRate": 22,
+    "terms": [
+      5,
+      10,
+      15
+    ],
+    "loanRange": [
+      200000,
+      20000000
+    ]
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "nameZh": "尼日利亚",
+    "currency": "NGN",
+    "currencySymbol": "₦",
+    "baseRate": 17,
+    "mortgageSpread": 5,
+    "firstTimeRate": 22,
+    "terms": [
+      5,
+      10,
+      15
+    ],
+    "loanRange": [
+      5000000,
+      300000000
+    ]
+  }
+]

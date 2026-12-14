@@ -1,0 +1,106 @@
+[
+  {
+    "name": "AE.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/AE.json"
+  },
+  {
+    "name": "AT.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/AT.json"
+  },
+  {
+    "name": "AU.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/AU.json"
+  },
+  {
+    "name": "BE.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/BE.json"
+  },
+  {
+    "name": "BR.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/BR.json"
+  },
+  {
+    "name": "CA.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/CA.json"
+  },
+  {
+    "name": "CH.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/CH.json"
+  },
+  {
+    "name": "DE.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/DE.json"
+  },
+  {
+    "name": "DK.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/DK.json"
+  },
+  {
+    "name": "ES.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/ES.json"
+  },
+  {
+    "name": "FR.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/FR.json"
+  },
+  {
+    "name": "GB.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/GB.json"
+  },
+  {
+    "name": "IE.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/IE.json"
+  },
+  {
+    "name": "IN.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/IN.json"
+  },
+  {
+    "name": "IT.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/IT.json"
+  },
+  {
+    "name": "JP.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/JP.json"
+  },
+  {
+    "name": "KR.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/KR.json"
+  },
+  {
+    "name": "NL.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/NL.json"
+  },
+  {
+    "name": "NO.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/NO.json"
+  },
+  {
+    "name": "NZ.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/NZ.json"
+  },
+  {
+    "name": "PL.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/PL.json"
+  },
+  {
+    "name": "PT.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/PT.json"
+  },
+  {
+    "name": "SE.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/SE.json"
+  },
+  {
+    "name": "SG.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/SG.json"
+  },
+  {
+    "name": "TR.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/TR.json"
+  },
+  {
+    "name": "US.json",
+    "url": "https://raw.githubusercontent.com/ismysalarygood/world-tax-brackets/main/data/US.json"
+  }
+]

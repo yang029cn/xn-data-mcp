@@ -1,0 +1,9 @@
+node_modules/
+dist/
+local-file-ai/
+data/region-descriptions.json
+*.tgz
+*.log
+.env
+.npmrc
+.DS_Store

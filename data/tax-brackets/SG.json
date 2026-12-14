@@ -1,0 +1,25 @@
+{
+  "country": "Singapore",
+  "country_code": "SG",
+  "currency": "SGD",
+  "currency_symbol": "$",
+  "filing_status": "resident",
+  "tax_year": 2025,
+  "source": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+  "notes": "Year of Assessment 2025. No social security contributions for employees (employer pays CPF). No capital gains tax.",
+  "brackets": [
+    { "min": 0, "max": 20000, "rate": 0.0 },
+    { "min": 20000, "max": 30000, "rate": 0.02 },
+    { "min": 30000, "max": 40000, "rate": 0.035 },
+    { "min": 40000, "max": 80000, "rate": 0.07 },
+    { "min": 80000, "max": 120000, "rate": 0.115 },
+    { "min": 120000, "max": 160000, "rate": 0.15 },
+    { "min": 160000, "max": 200000, "rate": 0.18 },
+    { "min": 200000, "max": 240000, "rate": 0.19 },
+    { "min": 240000, "max": 280000, "rate": 0.195 },
+    { "min": 280000, "max": 320000, "rate": 0.20 },
+    { "min": 320000, "max": 500000, "rate": 0.22 },
+    { "min": 500000, "max": 1000000, "rate": 0.23 },
+    { "min": 1000000, "max": null, "rate": 0.24 }
+  ]
+}

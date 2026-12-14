@@ -1,0 +1,14 @@
+{
+  "country": "Ireland",
+  "country_code": "IE",
+  "currency": "EUR",
+  "currency_symbol": "€",
+  "filing_status": "single",
+  "tax_year": 2025,
+  "source": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+  "notes": "Income tax rates only. USC (Universal Social Charge) of 0.5-8% and PRSI (social insurance) of 4% apply in addition. Personal tax credit of €2,000.",
+  "brackets": [
+    { "min": 0, "max": 44000, "rate": 0.20 },
+    { "min": 44000, "max": null, "rate": 0.40 }
+  ]
+}

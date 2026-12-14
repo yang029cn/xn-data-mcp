@@ -1,0 +1,285 @@
+# xn-data-mcp 上线清单
+
+> 目标：把 `xn-data-mcp` 从本地可运行，推进到 npm 可安装、目录可收录、定价可收款。
+
+---
+
+## 1. 当前状态
+
+已完成：
+
+- [x] 9 个 MCP 工具
+- [x] CLI
+- [x] 包内数据快照
+- [x] SKILL.md / README.md / PRICING.md / PLAN.md
+- [x] LICENSE
+- [x] 本地地区描述导出（61,820 条，111 MB，不进 npm 包）
+- [x] `npm run verify`（build + smoke）
+- [x] MCP stdio 端到端调用验证
+
+未完成（需要你的账号/决策）：
+
+- [x] GitHub 用户名 `yang029cn` 已写入 `package.json`
+- [x] `npm login --registry=https://registry.npmjs.org`
+- [x] `npm publish --registry=https://registry.npmjs.org`（`xn-data-mcp@0.1.0` 已发布）
+- [ ] GitHub 仓库创建与 push
+- [ ] MCPize / Glama / mcp.so 目录提交
+- [ ] 定价页收款链接配置
+
+---
+
+## 2. 发布前 5 分钟
+
+### 2.1 确认仓库元数据
+
+`package.json` 已写入 GitHub 用户名 `yang029cn`：
+
+```json
+"repository": { "url": "git+https://github.com/yang029cn/xn-data-mcp.git" },
+"homepage": "https://github.com/yang029cn/xn-data-mcp#readme",
+"bugs": { "url": "https://github.com/yang029cn/xn-data-mcp/issues" }
+```
+
+如仓库地址变化，改这三处即可。
+
+### 2.2 登录 npm
+
+当前 registry 是 npmmirror，发布必须显式指定官方源：
+
+```bash
+cd /d/word/www/ai
+npm login --registry=https://registry.npmjs.org
+npm whoami --registry=https://registry.npmjs.org
+```
+
+npm 官方规则：**发布包必须满足以下二选一**：
+
+1. 账号开启 2FA；或
+2. 使用勾选了 `Bypass two-factor authentication` 的 granular access token。
+
+如果 `npm publish` 报 `E403 ... Two-factor authentication ... required`，按下面选一条路。
+
+### 路线 A（最省事，不需要验证器 App）：granular token
+
+1. 登录 https://www.npmjs.com → 头像 → Access Tokens → Generate New Token → **Granular Access Token**
+2. Packages 权限选 **Read and write (publish and stage)**；首次发布新包选 **All packages**
+3. **Organizations 权限必须选 `No access`**。如果停在 `Read and write` 却没选组织，生成时会报 `You must select at least one organization if granting organization permissions to this token.`
+4. 勾选 **Bypass two-factor authentication**
+5. Allowed IP ranges 留空；Expiration 选 7 天即可
+6. 点 **Generate token**，立刻复制 token 后写入项目 `.npmrc`：
+
+```bash
+cd /d/word/www/ai
+npm config set //registry.npmjs.org/:_authToken=YOUR_TOKEN --location=project
+npm publish --registry=https://registry.npmjs.org
+```
+
+`.npmrc` 已加入 `.gitignore`，不会被提交。
+
+### 路线 B（已开启 2FA）：取当前第二次验证
+
+如果你账号已经开了 2FA，第二次验证可能来自：
+
+- 电脑弹窗：Windows Hello / 指纹 / 人脸 / 安全密钥（npm 目前也支持 WebAuthn）
+- 手机验证器 App：Microsoft Authenticator、Google Authenticator、Authy、1Password、Bitwarden 等
+- npm 账号页面里的 recovery code（**不建议用于发布**：用 recovery code 登录会触发 72 小时安全冻结，期间不能发布）
+
+拿到**验证器 App 当前的 6 位码**后立刻执行：
+
+```bash
+npm publish --registry=https://registry.npmjs.org --otp=123456
+```
+
+如果电脑弹出 Windows Hello / 安全密钥验证，直接按提示完成即可，不需要 `--otp`。
+
+如果你从没设置过 2FA，那就没有验证器 App；走路线 A 最快。以后想长期安全工作，再去 npm 网页开启 2FA。
+
+### 2.3 最终验证
+
+```bash
+cd /d/word/www/ai
+npm run verify
+npm pack --dry-run
+```
+
+确认 tarball 里**没有** `data/region-descriptions.json`（111 MB 不应进包）。
+
+### 2.4 发布
+
+```bash
+npm publish
+```
+
+`prepublishOnly` 会自动再跑一次 build + smoke。
+
+---
+
+## 3. GitHub 仓库
+
+根目录 `.gitignore` 已排除 `local-file-ai/`、111 MB 地区描述文件、`dist/` 和 `node_modules/`，所以 `git add .` 只会提交方案一。
+
+```bash
+cd /d/word/www/ai
+git init
+git add .
+git commit -m "feat: xn-data-mcp 0.1.0"
+git remote add origin https://github.com/yang029cn/xn-data-mcp.git
+git push -u origin main
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+建议仓库描述：
+
+```text
+MCP server for verified public datasets: central bank rates, tax brackets, mortgage rates, GDP, FX, weather and cost of living.
+```
+
+Topics：
+
+```text
+mcp model-context-protocol ai-agent data central-bank tax mortgage gdp typescript
+```
+
+### GitHub Release Notes 草稿
+
+```markdown
+## xn-data-mcp v0.1.0
+
+First public release.
+
+9 tools:
+- list_datasets
+- get_weather_history
+- get_central_bank_rate
+- get_tax_brackets
+- get_mortgage_rate
+- get_gdp
+- get_region_desc
+- fx_convert
+- get_cost_of_living
+
+Install:
+  npx -y xn-data-mcp-server
+
+Free tier: 100 calls/day. No API key required.
+All results include source and extraction date.
+
+See README.md for Claude Desktop / Cursor / Cherry Studio configuration.
+```
+
+---
+
+## 4. 目录提交
+
+### 4.1 MCPize（主变现）
+
+- 类型：Remote / stdio 均可，优先用 GitHub 仓库接入。
+- 命令：`npx`
+- 参数：`-y xn-data-mcp-server`
+- 环境：`XN_LICENSE_KEY`（Pro 用）
+- 定价：Free 100 calls/day；Pro $9/month；LTD $149。
+- 分成：平台 80%。
+
+简介：
+
+```text
+xn-data-mcp gives AI assistants direct access to verified public datasets: BIS central bank policy rates, 26-country tax brackets, 44-country mortgage rates, World Bank GDP, historical FX, weather history and cost-of-living estimates. Every result includes source and extraction date. No model calls, no API key for free tier.
+```
+
+### 4.2 Glama Registry
+
+提交同样的 stdio 配置，标签填：`data`, `finance`, `research`, `typescript`。
+
+### 4.3 mcp.so
+
+提交 GitHub 仓库 URL。图标可先用文字 logo，后续补 512×512 PNG。
+
+---
+
+## 5. Product Hunt（可选曝光）
+
+标题：
+
+```text
+xn-data-mcp
+```
+
+Tagline：
+
+```text
+Stop letting AI guess numbers. Give it verified data.
+```
+
+Description：
+
+```text
+A read-only MCP server that lets Claude, Cursor and Cherry Studio query central bank rates, tax brackets, mortgage rates, GDP, FX and weather history. Every answer includes a source and extraction date.
+```
+
+需要素材：
+
+- 5 张截图：工具列表、利率返回、税级返回、汇率换算、Claude Desktop 配置
+- 30 秒录屏：问“美国现在利率多少”，展示返回结果
+- Maker comment：写“我把自己站点的数据做成了 MCP Server，AI 不用再编数字”
+
+---
+
+## 6. 社区冷启动文案
+
+### 英文
+
+```text
+I packaged public datasets into an MCP server.
+
+9 tools, zero model calls, every result has a source and extraction date:
+- BIS central bank rates (49 countries)
+- tax brackets (26 countries)
+- mortgage rates (44 countries)
+- World Bank GDP per capita
+- FX, weather history, cost of living
+
+Works in Claude Desktop / Cursor / Cherry Studio.
+Free tier: 100 calls/day.
+
+npm: xn-data-mcp
+```
+
+### 中文
+
+```text
+把自己的公开数据做成了 MCP Server，AI 终于不用瞎编数字了。
+
+9 个工具：央行利率、税级、房贷、GDP、汇率、天气、物价……
+每个结果都带来源和更新日期，不调用大模型，免费 100 次/天。
+Claude Desktop / Cursor / Cherry Studio 都能接。
+```
+
+发 30–50 条真回答，再附仓库链接。优先 `r/ClaudeAI`、`r/LocalLLaMA`、V2EX、少数派、知乎。
+
+---
+
+## 7. 收款激活
+
+1. MCPize 上配置 Pro $9/月、LTD $149。
+2. GitHub README 里把 `PRICING.md` 链接放到显眼位置。
+3. 找 10 个种子用户，送 LTD 换反馈。
+4. 拿到第一个付费用户后，把反馈截图更新到 README。
+5. README 留企业定制邮箱，承接 $5,000–20,000 connector 项目。
+
+---
+
+## 8. 地区描述数据（重要）
+
+`data/region-descriptions.json` 已从 YZNCMS 导出，61,820 条、111 MB。
+
+- 本地运行可读到，用于 `get_region_desc`。
+- **不会进入 npm 包**，因为体积太大。
+- 如需重新导出：
+
+```bash
+cd /d/word/www/ai
+php -d memory_limit=1G scripts/export-region-desc.php
+```
+
+可用环境变量覆盖数据库连接：`DB_HOST` / `DB_NAME` / `DB_USER` / `DB_PASS`。

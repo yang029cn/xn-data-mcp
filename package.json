@@ -1,0 +1,70 @@
+{
+  "name": "xn-data-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing structured public datasets: central bank rates, tax brackets, mortgage rates, GDP, FX, weather history and cost of living.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "xn-data-mcp": "dist/cli.js",
+    "xn-data-mcp-server": "dist/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yang029cn/xn-data-mcp.git"
+  },
+  "homepage": "https://github.com/yang029cn/xn-data-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/yang029cn/xn-data-mcp/issues"
+  },
+  "files": [
+    "dist",
+    "data/bis-rates-data.json",
+    "data/wb-gdp-per-capita.json",
+    "data/mortgage-countries.json",
+    "data/col-cities.json",
+    "data/tax-brackets",
+    "data/fx-cache",
+    "data/weather-history",
+    "scripts/export-region-desc.php",
+    "README.md",
+    "SKILL.md",
+    "PRICING.md",
+    "PLAN.md",
+    "LAUNCH.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "cli": "tsx src/cli.ts data",
+    "build": "tsc --noEmit && tsup src/index.ts src/server.ts src/cli.ts --format esm --clean",
+    "smoke": "tsx scripts/smoke.ts",
+    "verify": "npm run build && npm run smoke",
+    "start": "node dist/server.js",
+    "prepublishOnly": "npm run verify"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "data",
+    "central-bank-rates",
+    "tax-brackets",
+    "mortgage",
+    "gdp",
+    "fx",
+    "weather-history"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

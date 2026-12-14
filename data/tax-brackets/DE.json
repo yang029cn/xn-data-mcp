@@ -1,0 +1,17 @@
+{
+  "country": "Germany",
+  "country_code": "DE",
+  "currency": "EUR",
+  "currency_symbol": "€",
+  "filing_status": "single",
+  "tax_year": 2025,
+  "source": "https://taxsummaries.pwc.com/germany/individual/taxes-on-personal-income",
+  "notes": "Federal income tax (Einkommensteuer). Germany uses a progressive formula between zones, not flat bracket rates. These are simplified approximations. Solidarity surcharge (5.5% of tax) exempted for most. Church tax (8-9% of tax) applies to church members.",
+  "brackets": [
+    { "min": 0, "max": 12096, "rate": 0.0 },
+    { "min": 12096, "max": 17443, "rate": 0.14 },
+    { "min": 17443, "max": 68480, "rate": 0.24 },
+    { "min": 68480, "max": 277826, "rate": 0.42 },
+    { "min": 277826, "max": null, "rate": 0.45 }
+  ]
+}

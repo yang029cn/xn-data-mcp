@@ -1,0 +1,16 @@
+{
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "currency": "GBP",
+  "currency_symbol": "£",
+  "filing_status": "individual",
+  "tax_year": "2025/26",
+  "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026",
+  "notes": "England, Wales & Northern Ireland rates. Personal allowance of £12,570 tapers for income over £100,000. Scotland has different rates.",
+  "brackets": [
+    { "min": 0, "max": 12570, "rate": 0.0 },
+    { "min": 12570, "max": 50270, "rate": 0.20 },
+    { "min": 50270, "max": 125140, "rate": 0.40 },
+    { "min": 125140, "max": null, "rate": 0.45 }
+  ]
+}
