@@ -28,9 +28,11 @@
 - [x] Glama Registry 已提交、认领并保存 Admin 简介：`https://glama.ai/mcp/servers/yang029cn/xn-data-mcp`
 - [x] mcpservers.org 免费提交完成（等待审核，最长 2 周）
 - [x] mcp.so / MCP Market：当前仅付费通道，已跳过
-- [x] MCPize HTTP 入口与部署配置已准备（待登录并部署到公网）
-- [ ] 撤销首次 MCPize 上传可能包含的 npm token（安全处理）
-- [ ] 定价页收款链接配置
+- [x] MCPize 已部署上线：`https://xn-data-mcp.mcpize.run`
+- [x] MCPize Marketplace：`https://mcpize.com/mcp/xn-data-mcp`
+- [x] 首次上传可能包含的 npm token 已撤销
+- [x] MCPize SEO/logo/分类/标签已补齐，公开页已显示 Free 100 calls/day 与 Pro $9/mo
+- [ ] Stripe Connect：按钮错误跳转，已提交 MCPize 支持反馈，等待回复
 
 ---
 
@@ -186,20 +188,24 @@ See README.md for Claude Desktop / Cursor / Cherry Studio configuration.
 - 已发布：`io.github.yang029cn/xn-data-mcp@0.1.1`
 - 验证：`https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.yang029cn%2Fxn-data-mcp`
 
-### 4.1 MCPize（首次上传失败，已修复配置待重部署）
+### 4.1 MCPize（已部署，公开资料完善，Stripe 待支持）
 
-- 入口：`https://mcpize.com/developers`
+- Marketplace：`https://mcpize.com/mcp/xn-data-mcp`（实际 slug 以页面为准：`xn-data-mcp`）
+- Gateway：`https://xn-data-mcp.mcpize.run`
+- Manage：`https://mcpize.com/developer/servers/5062cbd2-fa29-4c02-b60b-4759bc8c59c0/manage`
 - 文档：`https://docs.mcpize.com/doc/monetize-your-mcp-server`
 - 本地实现：`src/http.ts` + `src/mcp-server.ts`；`mcpize.yaml` 使用 `node dist/http.js`
-- MCP endpoint：`POST /mcp`；健康检查：`GET /health`
-- 已验证：`npm run verify` 9/9 PASS；`/mcp` 的 `initialize`、`tools/list`（9 个工具）、`tools/call` 均通过
-- 首次 `mcpize deploy`：构建通过、上传成功，但部署失败（`Request failed: 546`）；tarball 92.54 MB
-- 根因：本地 111 MB `data/region-descriptions.json` 被打包；且 MCPize 默认不排除 `.npmrc`
-- 已修复：新增 `.mcpizeignore`，排除地区描述文件、`.npmrc`、本地目录和 `*.tgz`；重算 tarball 为 176.81 KB，已确认不含敏感文件
-- 安全处理：首次上传成功的包可能包含 `.npmrc` 中的 npm token，需在 npmjs.com 撤销该 token
-- 待做：提交 `.mcpizeignore` → 重新 `mcpize deploy` → 得到 `https://<slug>.mcpize.run/mcp` → Dashboard → New Server → Connect Existing URL → Test Connection → Stripe / 定价 → Publish
+- 已验证：`npm run verify` 9/9 PASS；本地 `/mcp` 的 `initialize`、`tools/list`、`tools/call` 均通过
+- 首次 `mcpize deploy` 失败（`546`，tarball 92.54 MB），根因是 111 MB 地区描述文件被打包且 `.npmrc` 默认未被排除
+- 已修复：新增 `.mcpizeignore`，tarball 降到 176.81 KB，确认不含地区文件和 `.npmrc`
+- npm token 已撤销
+- 重新部署成功：Deployment complete，Gateway healthy，CLI 识别 9 tools / 0 resources / 0 prompts
+- 定价已保存：Free 100 requests/daily；Pro 5,000 requests/monthly，$9/mo
+- SEO 已手动保存：Title 44/60、Description 158/160；Logo 用 AI Generate；Category `Data & Analytics`；10 tags；Website/GitHub 填仓库地址
+- 公开页已显示 `Free 100 calls/day` + `Pro 5,000 calls/mo $9/mo`；托管网关调用需 MCPize API key，自托管 HTTP 默认仍无鉴权
+- Stripe Connect 入口异常：`Connect Stripe Account` 的目标链接是 `/developer/dashboard?tab=monetize`，不会打开 Stripe onboarding；已通过页面反馈提交证据，等待支持回复
 - 环境：`XN_LICENSE_KEY`（Pro 用）
-- 定价：Free 100 calls/day；Pro $9/month；LTD $149。
+- LTD `$149` 继续放在 `PRICING.md` 和人工销售里
 - 分成：平台 80%。
 
 简介：
@@ -301,7 +307,7 @@ Claude Desktop / Cursor / Cherry Studio 都能接。
 
 ## 7. 收款激活
 
-1. MCPize 上配置 Pro $9/月、LTD $149。
+1. MCPize 上 Pro $9/月已配置并公开显示；LTD $149 待 Stripe 解决后配置。
 2. GitHub README 里把 `PRICING.md` 链接放到显眼位置。
 3. 找 10 个种子用户，送 LTD 换反馈。
 4. 拿到第一个付费用户后，把反馈截图更新到 README。

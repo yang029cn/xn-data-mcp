@@ -61,6 +61,8 @@ npm run start:http
 
 `mcpize.yaml` 已按该入口配置，用于 MCPize 托管部署。
 
+MCPize 托管入口 `https://xn-data-mcp.mcpize.run` 已启用订阅门禁：Free 100 次/天、Pro 5,000 次/月（$9/mo）。通过该入口调用需要 MCPize 账号签发的 API key；自己按上面命令运行的 HTTP 服务默认无鉴权。
+
 ## 接入 AI 客户端
 
 ### Claude Desktop
