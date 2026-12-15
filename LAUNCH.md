@@ -21,9 +21,12 @@
 
 - [x] GitHub 用户名 `yang029cn` 已写入 `package.json`
 - [x] `npm login --registry=https://registry.npmjs.org`
-- [x] `npm publish --registry=https://registry.npmjs.org`（`xn-data-mcp@0.1.0` 已发布）
-- [ ] GitHub 仓库创建与 push
-- [ ] MCPize / Glama / mcp.so 目录提交
+- [x] `npm publish --registry=https://registry.npmjs.org`（`0.1.0`、`0.1.1` 已发布；`latest=0.1.1`）
+- [x] `0.1.1` 已包含官方 Registry 要求的 `mcpName`
+- [x] GitHub 仓库创建与 push（main + `v0.1.0` tag）
+- [x] 官方 MCP Registry 发布：`io.github.yang029cn/xn-data-mcp@0.1.1`（active / isLatest）
+- [x] Glama Registry 已提交并生成目录页：`https://glama.ai/mcp/servers/yang029cn/xn-data-mcp`（待认领）
+- [ ] MCPize / mcp.so 目录提交
 - [ ] 定价页收款链接配置
 
 ---
@@ -107,7 +110,7 @@ npm pack --dry-run
 ### 2.4 发布
 
 ```bash
-npm publish
+npm publish --registry=https://registry.npmjs.org
 ```
 
 `prepublishOnly` 会自动再跑一次 build + smoke。
@@ -172,11 +175,20 @@ See README.md for Claude Desktop / Cursor / Cherry Studio configuration.
 
 ## 4. 目录提交
 
-### 4.1 MCPize（主变现）
+### 4.0 官方 MCP Registry（已完成）
 
-- 类型：Remote / stdio 均可，优先用 GitHub 仓库接入。
-- 命令：`npx`
-- 参数：`-y xn-data-mcp-server`
+- 网页：`https://registry.modelcontextprotocol.io/`（用于查询，不是提交表单）
+- 提交位置：项目根目录 `server.json`
+- 发布命令：`mcp-publisher publish`
+- 已发布：`io.github.yang029cn/xn-data-mcp@0.1.1`
+- 验证：`https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.yang029cn%2Fxn-data-mcp`
+
+### 4.1 MCPize（主变现，待做）
+
+- 入口：`https://mcpize.com/developers`
+- 文档：`https://docs.mcpize.com/doc/monetize-your-mcp-server`
+- 注意：当前变现流程要求公网可访问的 HTTPS MCP endpoint URL，不是本地 stdio / `npx` 命令；需先把服务部署成 Streamable HTTP。
+- 流程：Dashboard → New Server → Connect Existing URL → Test Connection → Stripe / 定价 → Publish。
 - 环境：`XN_LICENSE_KEY`（Pro 用）
 - 定价：Free 100 calls/day；Pro $9/month；LTD $149。
 - 分成：平台 80%。
@@ -187,13 +199,18 @@ See README.md for Claude Desktop / Cursor / Cherry Studio configuration.
 xn-data-mcp gives AI assistants direct access to verified public datasets: BIS central bank policy rates, 26-country tax brackets, 44-country mortgage rates, World Bank GDP, historical FX, weather history and cost-of-living estimates. Every result includes source and extraction date. No model calls, no API key for free tier.
 ```
 
-### 4.2 Glama Registry
+### 4.2 Glama Registry（已提交，待认领）
 
-提交同样的 stdio 配置，标签填：`data`, `finance`, `research`, `typescript`。
+- 目录页：`https://glama.ai/mcp/servers/yang029cn/xn-data-mcp`
+- 认领：页面点 **Claim** → 用 GitHub `yang029cn` 授权 → **Check maintainer access**
+- `glama.json` 已加入仓库：`maintainers: ["yang029cn"]`，用于认领和索引元数据
+- 标签：`data`, `finance`, `research`, `typescript`
 
-### 4.3 mcp.so
+### 4.3 mcp.so（待做）
 
-提交 GitHub 仓库 URL。图标可先用文字 logo，后续补 512×512 PNG。
+- 入口：`https://mcp.so/submit`
+- 填 GitHub 仓库 URL：`https://github.com/yang029cn/xn-data-mcp`
+- 图标可先用文字 logo，后续补 512×512 PNG。
 
 ---
 

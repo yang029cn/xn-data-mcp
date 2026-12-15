@@ -9,7 +9,7 @@ import { checkQuota } from "./quota.js";
 import { getTool, TOOLS } from "./tools.js";
 
 const server = new Server(
-  { name: "xn-data-mcp", version: "0.1.0" },
+  { name: "xn-data-mcp", version: "0.1.1" },
   { capabilities: { tools: {} } },
 );
 

@@ -1,6 +1,7 @@
 {
   "name": "xn-data-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.yang029cn/xn-data-mcp",
   "description": "MCP server exposing structured public datasets: central bank rates, tax brackets, mortgage rates, GDP, FX, weather history and cost of living.",
   "type": "module",
   "main": "./dist/index.js",

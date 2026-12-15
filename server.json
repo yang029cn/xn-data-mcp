@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yang029cn/xn-data-mcp",
+  "title": "xn-data-mcp",
+  "description": "MCP server for verified public datasets: rates, taxes, GDP, FX, weather and living costs.",
+  "repository": {
+    "url": "https://github.com/yang029cn/xn-data-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "xn-data-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
