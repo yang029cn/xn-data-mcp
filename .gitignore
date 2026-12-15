@@ -6,4 +6,5 @@ data/region-descriptions.json
 *.log
 .env
 .npmrc
+.mcpize/
 .DS_Store

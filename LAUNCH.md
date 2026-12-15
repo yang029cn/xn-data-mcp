@@ -29,6 +29,7 @@
 - [x] mcpservers.org 免费提交完成（等待审核，最长 2 周）
 - [x] mcp.so / MCP Market：当前仅付费通道，已跳过
 - [x] MCPize HTTP 入口与部署配置已准备（待登录并部署到公网）
+- [ ] 撤销首次 MCPize 上传可能包含的 npm token（安全处理）
 - [ ] 定价页收款链接配置
 
 ---
@@ -185,14 +186,18 @@ See README.md for Claude Desktop / Cursor / Cherry Studio configuration.
 - 已发布：`io.github.yang029cn/xn-data-mcp@0.1.1`
 - 验证：`https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.yang029cn%2Fxn-data-mcp`
 
-### 4.1 MCPize（本地入口已就绪，待部署）
+### 4.1 MCPize（首次上传失败，已修复配置待重部署）
 
 - 入口：`https://mcpize.com/developers`
 - 文档：`https://docs.mcpize.com/doc/monetize-your-mcp-server`
 - 本地实现：`src/http.ts` + `src/mcp-server.ts`；`mcpize.yaml` 使用 `node dist/http.js`
 - MCP endpoint：`POST /mcp`；健康检查：`GET /health`
 - 已验证：`npm run verify` 9/9 PASS；`/mcp` 的 `initialize`、`tools/list`（9 个工具）、`tools/call` 均通过
-- 待做：登录 MCPize → `mcpize deploy` → 得到 `https://<slug>.mcpize.run/mcp` → Dashboard → New Server → Connect Existing URL → Test Connection → Stripe / 定价 → Publish
+- 首次 `mcpize deploy`：构建通过、上传成功，但部署失败（`Request failed: 546`）；tarball 92.54 MB
+- 根因：本地 111 MB `data/region-descriptions.json` 被打包；且 MCPize 默认不排除 `.npmrc`
+- 已修复：新增 `.mcpizeignore`，排除地区描述文件、`.npmrc`、本地目录和 `*.tgz`；重算 tarball 为 176.81 KB，已确认不含敏感文件
+- 安全处理：首次上传成功的包可能包含 `.npmrc` 中的 npm token，需在 npmjs.com 撤销该 token
+- 待做：提交 `.mcpizeignore` → 重新 `mcpize deploy` → 得到 `https://<slug>.mcpize.run/mcp` → Dashboard → New Server → Connect Existing URL → Test Connection → Stripe / 定价 → Publish
 - 环境：`XN_LICENSE_KEY`（Pro 用）
 - 定价：Free 100 calls/day；Pro $9/month；LTD $149。
 - 分成：平台 80%。

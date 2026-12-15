@@ -1,0 +1,12 @@
+# Local-only data export (111 MB); not used by the hosted server.
+# MCPize splits paths with "/" while Windows returns backslashes, so include both forms.
+data/region-descriptions.json
+data\region-descriptions.json
+region-descriptions.json
+
+# Credentials must never be uploaded
+.npmrc
+
+# Local files that are not part of the hosted server
+local-file-ai
+*.tgz
