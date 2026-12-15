@@ -25,8 +25,10 @@
 - [x] `0.1.1` 已包含官方 Registry 要求的 `mcpName`
 - [x] GitHub 仓库创建与 push（main + `v0.1.0` tag）
 - [x] 官方 MCP Registry 发布：`io.github.yang029cn/xn-data-mcp@0.1.1`（active / isLatest）
-- [x] Glama Registry 已提交并生成目录页：`https://glama.ai/mcp/servers/yang029cn/xn-data-mcp`（待认领）
-- [ ] MCPize / mcp.so 目录提交
+- [x] Glama Registry 已提交、认领并保存 Admin 简介：`https://glama.ai/mcp/servers/yang029cn/xn-data-mcp`
+- [x] mcpservers.org 免费提交完成（等待审核，最长 2 周）
+- [x] mcp.so / MCP Market：当前仅付费通道，已跳过
+- [x] MCPize HTTP 入口与部署配置已准备（待登录并部署到公网）
 - [ ] 定价页收款链接配置
 
 ---
@@ -183,12 +185,14 @@ See README.md for Claude Desktop / Cursor / Cherry Studio configuration.
 - 已发布：`io.github.yang029cn/xn-data-mcp@0.1.1`
 - 验证：`https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.yang029cn%2Fxn-data-mcp`
 
-### 4.1 MCPize（主变现，待做）
+### 4.1 MCPize（本地入口已就绪，待部署）
 
 - 入口：`https://mcpize.com/developers`
 - 文档：`https://docs.mcpize.com/doc/monetize-your-mcp-server`
-- 注意：当前变现流程要求公网可访问的 HTTPS MCP endpoint URL，不是本地 stdio / `npx` 命令；需先把服务部署成 Streamable HTTP。
-- 流程：Dashboard → New Server → Connect Existing URL → Test Connection → Stripe / 定价 → Publish。
+- 本地实现：`src/http.ts` + `src/mcp-server.ts`；`mcpize.yaml` 使用 `node dist/http.js`
+- MCP endpoint：`POST /mcp`；健康检查：`GET /health`
+- 已验证：`npm run verify` 9/9 PASS；`/mcp` 的 `initialize`、`tools/list`（9 个工具）、`tools/call` 均通过
+- 待做：登录 MCPize → `mcpize deploy` → 得到 `https://<slug>.mcpize.run/mcp` → Dashboard → New Server → Connect Existing URL → Test Connection → Stripe / 定价 → Publish
 - 环境：`XN_LICENSE_KEY`（Pro 用）
 - 定价：Free 100 calls/day；Pro $9/month；LTD $149。
 - 分成：平台 80%。
@@ -199,18 +203,32 @@ See README.md for Claude Desktop / Cursor / Cherry Studio configuration.
 xn-data-mcp gives AI assistants direct access to verified public datasets: BIS central bank policy rates, 26-country tax brackets, 44-country mortgage rates, World Bank GDP, historical FX, weather history and cost-of-living estimates. Every result includes source and extraction date. No model calls, no API key for free tier.
 ```
 
-### 4.2 Glama Registry（已提交，待认领）
+### 4.2 Glama Registry（已认领）
 
 - 目录页：`https://glama.ai/mcp/servers/yang029cn/xn-data-mcp`
-- 认领：页面点 **Claim** → 用 GitHub `yang029cn` 授权 → **Check maintainer access**
-- `glama.json` 已加入仓库：`maintainers: ["yang029cn"]`，用于认领和索引元数据
-- 标签：`data`, `finance`, `research`, `typescript`
+- 已用 GitHub `yang029cn` 完成 **Check maintainer access**
+- Admin 简介已保存；公开页可能仍短暂显示旧 README 简介，等同步即可
+- `glama.json` 已加入仓库：`maintainers: ["yang029cn"]`
+- 标签：`Finance`, `Open Data`, `Weather Services`
 
-### 4.3 mcp.so（待做）
+### 4.3 mcp.so（跳过：当前仅付费）
 
 - 入口：`https://mcp.so/submit`
-- 填 GitHub 仓库 URL：`https://github.com/yang029cn/xn-data-mcp`
-- 图标可先用文字 logo，后续补 512×512 PNG。
+- 当前表单只显示 `$69` 一次性发布，没有免费通道，暂不付费提交。
+
+### 4.4 MCP Market（跳过：当前仅付费）
+
+- 入口：`https://mcpmarket.com/submit`
+- 当前表单只显示 `$29` 加速发布，免费队列已不可见，暂不付费提交。
+
+### 4.5 mcpservers.org（已免费提交，待审核）
+
+- 入口：`https://mcpservers.org/submit`
+- Server Name：`xn-data-mcp`
+- Category：`Finance`
+- Repository：`https://github.com/yang029cn/xn-data-mcp`
+- Official MCP Registry Name：`io.github.yang029cn/xn-data-mcp`
+- 免费方案 `$0`，审核最长 2 周，通过后邮件通知。
 
 ---
 

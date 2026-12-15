@@ -1,0 +1,11 @@
+version: 1
+name: xn-data-mcp
+description: MCP server exposing verified public datasets via Streamable HTTP
+runtime: typescript
+entry: src/http.ts
+build:
+  install: npm ci
+  command: npm run build
+startCommand:
+  type: http
+  command: node dist/http.js

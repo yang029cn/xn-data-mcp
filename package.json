@@ -38,10 +38,11 @@
   "scripts": {
     "dev": "tsx src/server.ts",
     "cli": "tsx src/cli.ts data",
-    "build": "tsc --noEmit && tsup src/index.ts src/server.ts src/cli.ts --format esm --clean",
+    "build": "tsc --noEmit && tsup src/index.ts src/server.ts src/http.ts src/cli.ts --format esm --clean",
     "smoke": "tsx scripts/smoke.ts",
     "verify": "npm run build && npm run smoke",
     "start": "node dist/server.js",
+    "start:http": "node dist/http.js",
     "prepublishOnly": "npm run verify"
   },
   "keywords": [

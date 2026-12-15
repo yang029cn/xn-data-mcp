@@ -45,6 +45,22 @@ npm install -g xn-data-mcp
 
 包内自带约 1.1 MB 数据快照，安装后无需额外下载数据。
 
+### HTTP / 远程部署
+
+除本地 stdio 外，项目也提供无状态 Streamable HTTP 入口：
+
+```bash
+npm run build
+npm run start:http
+```
+
+默认监听 `0.0.0.0:3000`，可用 `PORT` / `HOST` 覆盖：
+
+- MCP endpoint：`POST /mcp`
+- Health check：`GET /health`
+
+`mcpize.yaml` 已按该入口配置，用于 MCPize 托管部署。
+
 ## 接入 AI 客户端
 
 ### Claude Desktop
